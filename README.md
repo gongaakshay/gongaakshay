@@ -1,112 +1,150 @@
-<!--
-GitHub Profile README
-Repository name: gongaakshay
--->
 
 <div align="center">
-  <h1>Hi, I'm Akshay Gonga</h1>
-  <h3>Cloud & DevOps Engineer | Infrastructure · Automation · Reliability</h3>
 
-  <p>
-    I build and automate cloud infrastructure, CI/CD workflows, and
-    containerized platforms. I enjoy troubleshooting systems, improving
-    deployment workflows, and learning how to make applications more
-    reliable and easier to operate.
-  </p>
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
-  <p>
-    <a href="https://www.linkedin.com/in/gonga-akshay/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://wellfound.com/u/gonga-akshay">
-      <img src="https://img.shields.io/badge/Wellfound-Profile-000000?style=flat-square&logo=wellfound&logoColor=white" alt="Wellfound" />
-    </a>
-    <a href="https://github.com/gongaakshay">
-      <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+# Hi 👋, I'm Akshay Gonga
+
+### Cloud & DevOps Engineer | Infrastructure · Automation · Reliability
+
+<img align="right" alt="Coding" width="350" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
+
+Building and automating cloud infrastructure, CI/CD workflows, and containerized platforms. Interested in solving infrastructure challenges, improving deployment workflows, and building reliable systems.
+
+- ☁️ Cloud Computing & DevOps
+- 🐧 Linux, Networking & Automation
+- ⚙️ CI/CD, Docker & Kubernetes
+- 🔭 Exploring DevSecOps and Site Reliability Engineering
+- 💼 Open to Cloud Engineer, DevOps Engineer & SRE opportunities
+- 📫 **gongaakshay0571@gmail.com**
+
+<br clear="both"/>
+
+<p align="center">
+<a href="https://www.linkedin.com/in/gonga-akshay/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/gongaakshay"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://wellfound.com/u/gonga-akshay"><img src="https://img.shields.io/badge/Wellfound-Profile-000000?style=for-the-badge&logo=wellfound&logoColor=white" /></a>
+</p>
+
 </div>
 
 ---
 
-## About
+## 🛠️ Languages and Tools
 
-- Cloud and DevOps engineer focused on **AWS, Google Cloud, Linux, networking, and automation**.
-- Hands-on experience with cloud infrastructure, CI/CD pipelines, containers, Kubernetes, and monitoring.
-- Interested in **DevSecOps, GitOps, infrastructure as code, and site reliability engineering**.
-- I prefer understanding how systems work end to end — from infrastructure and deployment to observability and troubleshooting.
-- **Currently open to** entry-level Cloud Engineer, DevOps Engineer, and SRE opportunities.
+### ☁️ Cloud Platforms
+<p align="left">
+<a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" width="45"/></a>
+<a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" width="45"/></a>
+</p>
 
-## Technical Skills
+### ⚙️ DevOps & Infrastructure
+<p align="left">
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45"/></a>
+<a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" width="45"/></a>
+<a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" width="45"/></a>
+<a href="https://www.jenkins.io/"><img src="https://skillicons.dev/icons?i=jenkins" width="45"/></a>
+<a href="https://argoproj.github.io/cd/"><img src="https://skillicons.dev/icons?i=argo" width="45"/></a>
+<a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" width="45"/></a>
+</p>
 
-| Area | Technologies |
-|---|---|
-| **Cloud** | AWS (EC2, EKS, VPC, IAM, EBS, S3), Google Cloud Platform (Compute Engine, VPC, IAM) |
-| **Infrastructure as Code** | Terraform |
-| **Containers & Orchestration** | Docker, Docker Compose, Kubernetes, Helm |
-| **CI/CD & GitOps** | Jenkins, Git, GitHub, Argo CD, Docker Hub |
-| **Security** | Trivy |
-| **Monitoring & Observability** | Prometheus, Grafana, Alertmanager, OpenTelemetry, Cloud Monitoring, Cloud Logging |
-| **Systems & Networking** | Linux, Nginx, SSH, DNS, TCP/IP, routing, firewall rules |
-| **Scripting & Programming** | Bash, Python, C++, SQL |
+### 📊 Monitoring & Observability
+<p align="left">
+<a href="https://prometheus.io/"><img src="https://skillicons.dev/icons?i=prometheus" width="45"/></a>
+<a href="https://grafana.com/"><img src="https://skillicons.dev/icons?i=grafana" width="45"/></a>
+</p>
 
-## Experience
+### 🖥️ Systems & Networking
+<p align="left">
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45"/></a>
+<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="45"/></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45"/></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45"/></a>
+</p>
 
-### Cloud Engineer · Cloud Ambassadors
+### 💻 Programming & Databases
+<p align="left">
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="45"/></a>
+<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="45"/></a>
+<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45"/></a>
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45"/></a>
+</p>
 
-**February 2026 – May 2026**
+---
 
-- Worked with **Google Cloud Compute Engine** Linux virtual machines and configured supporting VPC and IAM resources.
+## 💼 Experience
+
+### Cloud Engineer — Cloud Ambassadors
+**February 2026 – May 2026 | Bangalore, India**
+
+- Worked with Google Cloud Compute Engine Linux virtual machines and configured supporting VPC and IAM resources.
 - Built Jenkins workflows to build Docker images and publish them to Docker Hub following GitHub code changes.
 - Used Python and Bash to automate recurring operational tasks.
-- Set up Cloud Monitoring dashboards and log-based alerts to improve infrastructure visibility.
-- Troubleshot SSH connectivity and access issues by checking routes, firewall rules, and IAM permissions.
+- Set up Cloud Monitoring dashboards and log-based alerts.
+- Troubleshot SSH connectivity and access issues involving routes, firewall rules, and IAM permissions.
 - Maintained deployment documentation, setup guides, and operational runbooks.
 
-## Featured Projects
+### Web Developer Intern — ExcelR EdTech
+**May 2025 – July 2025 | Remote**
 
-### 1. DevBoard — Cloud-Native Application Delivery & Reliability Engineering
+- Developed responsive web components and application interfaces.
+- Integrated REST APIs and worked with relational databases.
+- Performed application testing, debugging, and improvements.
 
-An AI-powered Kanban platform with a focus on containerization, service connectivity, deployment workflows, and application reliability.
+---
 
-- Containerized a **six-service application** using Docker Compose.
-- Reduced the backend Docker image from **425 MB to 76.1 MB** — approximately **82% smaller**.
-- Configured an Nginx gateway for request routing and health checks.
-- Integrated an AI service using Ollama and Llama 3.2.
+## 🏆 Certifications
 
-[Read the project article](https://www.linkedin.com/pulse/beyond-deployment-engineering-reliability-devboard-gonga-akshay-i6wzf/) · [Explore my repositories](https://github.com/gongaakshay?tab=repositories)
+- Google Cloud Associate Cloud Engineer
+- Google Cloud Digital Leader
 
-### 2. EasyShop — End-to-End DevSecOps & GitOps Platform on AWS
+---
 
-An e-commerce application deployed on Amazon EKS, with infrastructure provisioning, automated delivery, security scanning, and observability.
+## 🎓 Education
 
-- Provisioned AWS EKS infrastructure using **Terraform**.
-- Built CI/CD workflows with **Jenkins** and Docker, publishing images to Docker Hub.
-- Implemented **Argo CD** for GitOps-based Kubernetes deployments.
-- Integrated **Trivy** for container image vulnerability scanning.
-- Added monitoring and alerting with **Prometheus, Grafana, and Alertmanager**.
-- Worked through deployment, persistent storage, and CI/CD trigger issues during implementation.
+**Bachelor of Technology — Computer Science and Engineering**
 
-[Source code](https://github.com/gongaakshay/tws-e-commerce-app-master) · [Live demo](https://easyshop-gonga-akshay.vercel.app) · [Read the project article](https://www.linkedin.com/pulse/easyshop-end-to-end-devsecops-gitops-platform-aws-gonga-akshay-iruyf/)
+Narsimha Reddy Engineering College, Secunderabad
 
-## Certifications
+2022 – 2026 | CGPA: 8.0/10
 
-- **Google Cloud — 2 certifications**
+---
 
-## Education
+## 📈 Competitive Programming
 
-**B.Tech — Narsimha Reddy Engineering College, Secunderabad**
+<p align="center">
+<a href="https://leetcode.com/gongaakshay71">
+<img src="https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+</a>
+<a href="https://codeforces.com/profile/gongaakshay0571">
+<img src="https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+</a>
+</p>
 
-Graduated: 2026 · CGPA: 8.0/10
+- LeetCode — Maximum Rating: **1902**
+- Codeforces — Maximum Rating: **1612**
 
-## Connect
+---
 
-- **LinkedIn:** [linkedin.com/in/gonga-akshay](https://www.linkedin.com/in/gonga-akshay/)
-- **Wellfound:** [wellfound.com/u/gonga-akshay](https://wellfound.com/u/gonga-akshay)
-- **GitHub:** [github.com/gongaakshay](https://github.com/gongaakshay)
+## 🌐 Connect With Me
+
+<p align="left">
+<a href="https://x.com/GongaAkshay"><img src="https://skillicons.dev/icons?i=twitter" width="40"/></a>
+<a href="https://www.linkedin.com/in/gonga-akshay/"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
+<a href="https://github.com/gongaakshay"><img src="https://skillicons.dev/icons?i=github" width="40"/></a>
+<a href="https://www.codechef.com/users/gongaakshay"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codechef.svg" width="40"/></a>
+<a href="https://www.hackerrank.com/gongaakshay0571"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/hackerrank.svg" width="40"/></a>
+<a href="https://codeforces.com/profile/gongaakshay0571"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codeforces.svg" width="40"/></a>
+<a href="https://leetcode.com/gongaakshay71"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/leetcode.svg" width="40"/></a>
+<a href="https://auth.geeksforgeeks.org/user/gongaakshay"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/geeksforgeeks.svg" width="40"/></a>
+</p>
 
 ---
 
 <div align="center">
-  <sub>Learning continuously. Automating thoughtfully. Building reliable systems.</sub>
+
+<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+
+**Learning continuously. Automating thoughtfully. Building reliable systems.**
+
 </div>
