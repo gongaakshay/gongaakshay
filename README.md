@@ -1,150 +1,195 @@
 
+<!-- Akshay Gonga | Cloud & DevOps Engineer -->
+
 <div align="center">
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
-# Hi 👋, I'm Akshay Gonga
+<br/>
 
-### Cloud & DevOps Engineer | Infrastructure · Automation · Reliability
+# AKSHAY GONGA
 
-<img align="right" alt="Coding" width="350" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
+### CLOUD & DEVOPS ENGINEER
 
-Building and automating cloud infrastructure, CI/CD workflows, and containerized platforms. Interested in solving infrastructure challenges, improving deployment workflows, and building reliable systems.
+**Cloud Infrastructure · DevOps Automation · Site Reliability Engineering**
 
-- ☁️ Cloud Computing & DevOps
-- 🐧 Linux, Networking & Automation
-- ⚙️ CI/CD, Docker & Kubernetes
-- 🔭 Exploring DevSecOps and Site Reliability Engineering
-- 💼 Open to Cloud Engineer, DevOps Engineer & SRE opportunities
-- 📫 **gongaakshay0571@gmail.com**
+<br/>
 
-<br clear="both"/>
+<a href="https://www.linkedin.com/in/gonga-akshay/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/gongaakshay">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://wellfound.com/u/gonga-akshay">
+<img src="https://img.shields.io/badge/WELLFOUND-000000?style=flat-square&logo=wellfound&logoColor=white" />
+</a>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/gonga-akshay/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://github.com/gongaakshay"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://wellfound.com/u/gonga-akshay"><img src="https://img.shields.io/badge/Wellfound-Profile-000000?style=for-the-badge&logo=wellfound&logoColor=white" /></a>
-</p>
+<br/><br/>
 
 </div>
 
----
+<img align="right" alt="Coding" width="300" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
 
-## 🛠️ Languages and Tools
+## ABOUT
 
-### ☁️ Cloud Platforms
-<p align="left">
-<a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" width="45"/></a>
-<a href="https://cloud.google.com/"><img src="https://skillicons.dev/icons?i=gcp" width="45"/></a>
-</p>
+Computer Science graduate focused on Cloud Computing and DevOps Engineering.
 
-### ⚙️ DevOps & Infrastructure
-<p align="left">
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="45"/></a>
-<a href="https://kubernetes.io/"><img src="https://skillicons.dev/icons?i=kubernetes" width="45"/></a>
-<a href="https://www.terraform.io/"><img src="https://skillicons.dev/icons?i=terraform" width="45"/></a>
-<a href="https://www.jenkins.io/"><img src="https://skillicons.dev/icons?i=jenkins" width="45"/></a>
-<a href="https://argoproj.github.io/cd/"><img src="https://skillicons.dev/icons?i=argo" width="45"/></a>
-<a href="https://nginx.org/"><img src="https://skillicons.dev/icons?i=nginx" width="45"/></a>
-</p>
+Interested in designing cloud infrastructure, automating deployment workflows, managing containerized environments, and improving system reliability.
 
-### 📊 Monitoring & Observability
-<p align="left">
-<a href="https://prometheus.io/"><img src="https://skillicons.dev/icons?i=prometheus" width="45"/></a>
-<a href="https://grafana.com/"><img src="https://skillicons.dev/icons?i=grafana" width="45"/></a>
-</p>
+I enjoy understanding systems end to end — from Linux administration and networking to CI/CD, infrastructure automation, and observability.
 
-### 🖥️ Systems & Networking
-<p align="left">
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="45"/></a>
-<a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" width="45"/></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="45"/></a>
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" width="45"/></a>
-</p>
+- **Location:** Hyderabad, India
+- **Focus:** Cloud Engineering & DevOps
+- **Experience:** Cloud Engineering
+- **Currently exploring:** DevSecOps, GitOps & SRE
+- **Contact:** gongaakshay0571@gmail.com
 
-### 💻 Programming & Databases
-<p align="left">
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="45"/></a>
-<a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" width="45"/></a>
-<a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" width="45"/></a>
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" width="45"/></a>
-</p>
+<br clear="both"/>
 
 ---
 
-## 💼 Experience
+## TECHNICAL EXPERTISE
 
-### Cloud Engineer — Cloud Ambassadors
-**February 2026 – May 2026 | Bangalore, India**
+### CLOUD PLATFORMS
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" alt="AWS and Google Cloud" />
+</p>
+
+**AWS:** EC2 · EKS · VPC · IAM · EBS · S3
+
+**Google Cloud:** Compute Engine · VPC · IAM · Cloud Storage · Cloud Monitoring · Cloud Logging
+
+### DEVOPS & INFRASTRUCTURE
+
+<p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,jenkins,ansible,nginx&theme=dark" alt="DevOps technologies" />
+</p>
+
+Docker · Docker Compose · Kubernetes · Helm · Terraform · Jenkins · Argo CD
+
+### MONITORING & OBSERVABILITY
+
+<p>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" alt="Monitoring tools" />
+</p>
+
+Prometheus · Grafana · Alertmanager · OpenTelemetry · Cloud Monitoring · Cloud Logging
+
+### SYSTEMS & AUTOMATION
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,python&theme=dark" alt="Systems and automation" />
+</p>
+
+Linux · Bash · Python · Git · GitHub · SSH · DNS · TCP/IP · Networking
+
+### PROGRAMMING & DATABASES
+
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,python,mysql,mongodb,postgres&theme=dark" alt="Programming and databases" />
+</p>
+
+C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
+
+---
+
+## PROFESSIONAL EXPERIENCE
+
+### Cloud Engineer
+**Cloud Ambassadors** | Bangalore, India
+
+`FEB 2026 — MAY 2026`
 
 - Worked with Google Cloud Compute Engine Linux virtual machines and configured supporting VPC and IAM resources.
 - Built Jenkins workflows to build Docker images and publish them to Docker Hub following GitHub code changes.
-- Used Python and Bash to automate recurring operational tasks.
-- Set up Cloud Monitoring dashboards and log-based alerts.
-- Troubleshot SSH connectivity and access issues involving routes, firewall rules, and IAM permissions.
+- Automated recurring operational tasks using Python and Bash.
+- Configured Cloud Monitoring dashboards and log-based alerts.
+- Troubleshot SSH connectivity, routing, firewall rules, and IAM permission issues.
 - Maintained deployment documentation, setup guides, and operational runbooks.
 
-### Web Developer Intern — ExcelR EdTech
-**May 2025 – July 2025 | Remote**
+### Web Developer Intern
+**ExcelR EdTech** | Remote
+
+`MAY 2025 — JUL 2025`
 
 - Developed responsive web components and application interfaces.
-- Integrated REST APIs and worked with relational databases.
+- Integrated REST APIs and relational databases.
 - Performed application testing, debugging, and improvements.
 
 ---
 
-## 🏆 Certifications
+## CERTIFICATIONS
+
+<p>
+<img src="https://img.shields.io/badge/Google%20Cloud-Associate%20Cloud%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+</p>
+
+<p>
+<img src="https://img.shields.io/badge/Google%20Cloud-Digital%20Leader-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+</p>
 
 - Google Cloud Associate Cloud Engineer
 - Google Cloud Digital Leader
 
 ---
 
-## 🎓 Education
+## EDUCATION
 
-**Bachelor of Technology — Computer Science and Engineering**
+**B.Tech — Computer Science and Engineering**
 
 Narsimha Reddy Engineering College, Secunderabad
 
-2022 – 2026 | CGPA: 8.0/10
+`2022 — 2026` · **CGPA: 8.0 / 10**
 
 ---
 
-## 📈 Competitive Programming
+## COMPETITIVE PROGRAMMING
 
 <p align="center">
 <a href="https://leetcode.com/gongaakshay71">
-<img src="https://img.shields.io/badge/LeetCode-Knight-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
+<img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
+&nbsp;
 <a href="https://codeforces.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/Codeforces-Expert-blue?style=for-the-badge&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/Codeforces-Expert-445f9d?style=for-the-badge&logo=codeforces&logoColor=white" />
 </a>
 </p>
-
-- LeetCode — Maximum Rating: **1902**
-- Codeforces — Maximum Rating: **1612**
-
----
-
-## 🌐 Connect With Me
-
-<p align="left">
-<a href="https://x.com/GongaAkshay"><img src="https://skillicons.dev/icons?i=twitter" width="40"/></a>
-<a href="https://www.linkedin.com/in/gonga-akshay/"><img src="https://skillicons.dev/icons?i=linkedin" width="40"/></a>
-<a href="https://github.com/gongaakshay"><img src="https://skillicons.dev/icons?i=github" width="40"/></a>
-<a href="https://www.codechef.com/users/gongaakshay"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codechef.svg" width="40"/></a>
-<a href="https://www.hackerrank.com/gongaakshay0571"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/hackerrank.svg" width="40"/></a>
-<a href="https://codeforces.com/profile/gongaakshay0571"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/codeforces.svg" width="40"/></a>
-<a href="https://leetcode.com/gongaakshay71"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/leetcode.svg" width="40"/></a>
-<a href="https://auth.geeksforgeeks.org/user/gongaakshay"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/geeksforgeeks.svg" width="40"/></a>
-</p>
-
----
 
 <div align="center">
 
+| Platform | Maximum Rating |
+|:---:|:---:|
+| LeetCode | **1902** |
+| Codeforces | **1612** |
+
+</div>
+
+---
+
+## LET'S CONNECT
+
+<div align="center">
+
+<a href="mailto:gongaakshay0571@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/gonga-akshay/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/gongaakshay">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
 
-**Learning continuously. Automating thoughtfully. Building reliable systems.**
+**BUILDING · AUTOMATING · IMPROVING RELIABILITY**
+
+<sub>Always learning. Always improving.</sub>
 
 </div>
