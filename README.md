@@ -49,7 +49,7 @@ const akshay = {
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
-    <img src="./assets/resume.svg?v=2" width="260" alt="My Resume"/>
+    <img src="./resume-glow.gif?v=1" width="280" alt="My Resume"/>
   </a>
 </p>
 
