@@ -15,36 +15,8 @@
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black)](https://www.hackerrank.com/profile/gongaakshay0571)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black)](https://www.codechef.com/users/gongaakshay)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=black)](https://codeforces.com/profile/gongaakshay0571)
-
-<img src="https://komarev.com/ghpvc/?username=hema-satya-nikhil&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
-
-</div>
-
-<!-- Coding Profiles -->
-
-
 <br/><br/>
-
-<a href="https://leetcode.com/u/gongaakshay571/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=black" />
-</a>
-<a href="https://www.hackerrank.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black" />
-</a>
-<a href="https://www.codechef.com/users/gongaakshay">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black" />
-</a>
-<a href="https://www.geeksforgeeks.org/profile/gongaakshay">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=black" />
-</a>
-<a href="https://codeforces.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=black" />
-</a>
-
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=gongaakshay&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" />
-
 </div>
 
 ---
