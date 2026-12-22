@@ -33,7 +33,7 @@ const akshay = {
 };
 ```
 
-<img align="right" alt="Coding Animation" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+<img align="right" alt="Coding Animation" width="350" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
 ### 🚀 What Drives Me
 
