@@ -120,11 +120,12 @@ C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
 ## CERTIFICATIONS
 
 <p>
-- Google Cloud Associate Cloud Engineer: <img src="https://img.shields.io/badge/Google%20Cloud-Associate%20Cloud%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+Google Cloud Associate Cloud Engineer <br>
+<img src="https://img.shields.io/badge/Google%20Cloud-Associate%20Cloud%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
 
 <p>
-- Google Cloud Digital Leader: <img src="https://img.shields.io/badge/Google%20Cloud-Digital%20Leader-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+Google Cloud Digital Leader <br> <img src="https://img.shields.io/badge/Google%20Cloud-Digital%20Leader-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
 
 ---
