@@ -5,6 +5,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=black)](https://linkedin.com/in/gonga-akshay)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=black)](mailto:gongaakshay0571@gmail.com)
+<br>
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=black)](https://leetcode.com/u/gongaakshay571)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black)](https://www.hackerrank.com/profile/gongaakshay0571)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black)](https://www.codechef.com/users/gongaakshay)
@@ -36,12 +37,12 @@ const akshay = {
 
 ### 🚀 What Drives Me
 
-- ☁️ **Cloud Engineering** – Building and managing cloud infrastructure.
-- ⚙️ **DevOps Automation** – Automating deployments and operational workflows.
-- 🐧 **Linux & Networking** – Understanding systems from the ground up.
-- 🐳 **Containerization** – Working with Docker and Kubernetes.
-- 📊 **Observability** – Monitoring applications and infrastructure.
-- 🧩 **Problem Solving** – Enjoy solving challenging technical problems.
+- 🧩 **Problem Solver** – Love tackling complex challenges with patience.
+- ☁️ **Cloud & DevOps Enthusiast** – Building, automating, and exploring cloud technologies.
+- ⚡ **Fast Learner** – Always curious and hungry to explore new technologies.
+- 💻 **Creative Coder** – I don't just write code, I craft meaningful solutions.
+- 📝 **Documentation Enthusiast** – Turning technical learnings into clear, useful documentation.
+- 🎯 **Detail-Oriented** – Enjoy refining projects and perfecting the little things.
 
 <br clear="right"/>
 
