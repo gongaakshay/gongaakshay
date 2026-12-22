@@ -197,6 +197,8 @@ I'm always excited to connect with fellow developers, work on interesting projec
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 
 </div>
-
-
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gongaakshay&layout=compact&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gongaakshay&show_icons=true&theme=radical&hide_border=true)
 [![GitHub Streak](https://streak-stats.demolab.com/?user=gongaakshay&theme=radical&cachebust=2)](https://git.io/streak-stats)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=gongaakshay&theme=radical&no-frame=true&row=1&column=6)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/api/username=gongaakshay&theme=react-dark&hide_border=true)
