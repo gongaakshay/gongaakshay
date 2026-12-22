@@ -43,6 +43,7 @@ const akshay = {
 - 💻 **Creative Coder** – Turning ideas into practical solutions.
 - 📝 **Documentation** – Making technical knowledge clear and useful.
 - 🎯 **Detail-Oriented** – Improving the little details that matter.
+- 🏗️ **Hands-on Builder** – Turning ideas and learnings into real-world projects.
 
 <br clear="right"/>
 
