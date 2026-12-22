@@ -1,22 +1,20 @@
-
-<!-- Akshay Gonga | Cloud & DevOps Engineer -->
-
 <div align="center">
 
 <!-- Animated Header -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Gonga%20Akshay&fontSize=42&fontAlignY=32&desc=Cloud%20%26amp%3B%20DevOps&descAlignY=51&descAlign=50&animation=twinkling" width="100%" />
 
-<div align="center">
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=black)](https://linkedin.com/in/gonga-akshay)
 [![Email](https://img.shields.io/badge/Email-Let's_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=black)](mailto:gongaakshay0571@gmail.com)
-<br>
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=black)](https://leetcode.com/u/gongaakshay571)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black)](https://www.hackerrank.com/profile/gongaakshay0571)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black)](https://www.codechef.com/users/gongaakshay)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=black)](https://www.geeksforgeeks.org/profile/gongaakshay)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=black)](https://codeforces.com/profile/gongaakshay0571)
-<br/><br/>
-<img src="https://komarev.com/ghpvc/?username=gongaakshay&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" />
+
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=gongaakshay&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views" />
+
 </div>
 
 ---
@@ -34,7 +32,6 @@ const akshay = {
     openTo: ["Cloud & DevOps Roles", "Software Engineering Opportunities", "Collaborations"]
 };
 ```
-
 <img align="right" alt="Coding" width="340" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
 
 ### 🚀 What Drives Me
