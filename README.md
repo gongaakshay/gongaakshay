@@ -4,7 +4,7 @@
 <div align="center">
 
 <!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=AKSHAY%20GONGA&fontSize=48&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Building%20Reliable%20Systems&descAlignY=56&descAlign=50&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Gonga%20Akshay&fontSize=42&fontAlignY=32&desc=Building%20Digital%20Experiences%20|%20One%20Line%20at%20a%20Time&descAlignY=51&descAlign=50&animation=twinkling" width="100%"/>
 
 <br/>
 
