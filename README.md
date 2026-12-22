@@ -26,30 +26,12 @@
 ```typescript
 const akshay = {
     location: "Hyderabad, India 🇮🇳",
+    education: "B.Tech CSE @ Narsimha Reddy Engineering College",
     role: "Cloud & DevOps Engineer",
-    focus: [
-        "Cloud Infrastructure",
-        "DevOps Automation",
-        "CI/CD Pipelines",
-        "Site Reliability Engineering"
-    ],
-    cloud: ["AWS", "Google Cloud Platform"],
-    technologies: [
-        "Linux",
-        "Docker",
-        "Kubernetes",
-        "Terraform",
-        "Jenkins",
-        "Python",
-        "Bash"
-    ],
-    currentlyExploring: [
-        "DevSecOps",
-        "GitOps",
-        "Cloud Architecture",
-        "Observability"
-    ],
-    motto: "Automate everything. Monitor everything. Improve continuously."
+    superpower: "Structured Learning + Breaking Down Complex Problems",
+    currentlyExploring: ["DevSecOps", "GitOps", "Cloud Architecture", "Observability"],
+    motto: "Automate everything. Monitor everything. Improve continuously.",
+    openTo: ["Cloud & DevOps Roles", "Software Engineering Opportunities", "Collaborations"]
 };
 ```
 
