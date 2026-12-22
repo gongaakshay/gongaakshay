@@ -3,143 +3,215 @@
 
 <div align="center">
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
+<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=190&section=header&text=AKSHAY%20GONGA&fontSize=48&fontAlignY=35&desc=Cloud%20%26%20DevOps%20Engineer%20%7C%20Building%20Reliable%20Systems&descAlignY=56&descAlign=50&animation=twinkling" width="100%" />
 
 <br/>
 
-# AKSHAY GONGA
-
-### CLOUD & DEVOPS ENGINEER
-
-**Cloud Infrastructure | Automation | CI/CD | Reliability Engineering**
+### CLOUD INFRASTRUCTURE | DEVOPS AUTOMATION | SRE
 
 <br/>
 
+<!-- GitHub Profile -->
 <a href="https://github.com/gongaakshay">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=black" />
 </a>
 
 <br/><br/>
 
+<!-- Coding Profiles -->
 <strong>CODING PROFILES</strong>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/gongaakshay571/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-</a>
-<a href="https://codeforces.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/Codeforces-445f9d?style=flat-square&logo=codeforces&logoColor=white" />
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=black" />
 </a>
 <a href="https://www.hackerrank.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" />
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black" />
 </a>
 <a href="https://www.codechef.com/users/gongaakshay">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" />
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black" />
 </a>
 <a href="https://www.geeksforgeeks.org/profile/gongaakshay">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=black" />
+</a>
+<a href="https://codeforces.com/profile/gongaakshay0571">
+<img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=black" />
 </a>
 
 <br/><br/>
 
+<img src="https://komarev.com/ghpvc/?username=gongaakshay&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" />
+
 </div>
 
 ---
 
-## ABOUT ME
+## 🎯 About Me
 
-<img align="right" alt="Coding" width="270" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
+```typescript
+const akshay = {
+    location: "Hyderabad, India 🇮🇳",
+    role: "Cloud & DevOps Engineer",
+    focus: [
+        "Cloud Infrastructure",
+        "DevOps Automation",
+        "CI/CD Pipelines",
+        "Site Reliability Engineering"
+    ],
+    cloud: ["AWS", "Google Cloud Platform"],
+    technologies: [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "Jenkins",
+        "Python",
+        "Bash"
+    ],
+    currentlyExploring: [
+        "DevSecOps",
+        "GitOps",
+        "Cloud Architecture",
+        "Observability"
+    ],
+    motto: "Automate everything. Monitor everything. Improve continuously."
+};
+```
 
-Computer Science graduate focused on Cloud Computing and DevOps Engineering.
+<img align="right" alt="Coding" width="340" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
 
-Interested in building reliable cloud infrastructure, automating deployment workflows, managing containerized environments, and improving system reliability.
+### 🚀 What Drives Me
 
-I enjoy understanding systems end to end — from Linux administration and networking to CI/CD, infrastructure automation, and observability.
+- ☁️ **Cloud Engineering** – Building and managing cloud infrastructure.
+- ⚙️ **DevOps Automation** – Automating deployments and operational workflows.
+- 🐧 **Linux & Networking** – Understanding systems from the ground up.
+- 🐳 **Containerization** – Working with Docker and Kubernetes.
+- 📊 **Observability** – Monitoring applications and infrastructure.
+- 🧩 **Problem Solving** – Enjoy solving challenging technical problems.
 
-- **Location:** Hyderabad, India
-- **Focus:** Cloud Engineering & DevOps
-- **Interests:** Infrastructure Automation, CI/CD, Observability
-- **Currently Exploring:** DevSecOps, GitOps & SRE
-- **Email:** gongaakshay0571@gmail.com
-
-<br/>
-
-<a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
-<img src="https://img.shields.io/badge/VIEW%20MY%20RESUME-Download%20PDF-2EA44F?style=for-the-badge&logo=googledrive&logoColor=white" />
-</a>
-
-<br clear="both"/>
-
----
-
-## TECH STACK
+<br clear="right"/>
 
 <div align="center">
 
-### ☁️ CLOUD PLATFORMS & NETWORKING
-
-<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" />
-
-<br/>
-
-**AWS**
-
-EC2 · EKS · VPC · IAM · EBS · S3
-
-**Google Cloud Platform**
-
-Compute Engine · VPC · IAM · Cloud Storage · Cloud Monitoring · Cloud Logging
-
-**Networking**
-
-VPC Architecture · Subnets · Firewall Rules · SSH · DNS · TCP/IP
-
-<br/>
-
-### ⚙️ CONTAINERS & DEPLOYMENT
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,nginx&theme=dark" />
-
-<br/>
-
-Docker · Docker Compose · Kubernetes · Helm · Jenkins · Nginx · Argo CD
-
-<br/>
-
-### 🔧 INFRASTRUCTURE & AUTOMATION
-
-<img src="https://skillicons.dev/icons?i=terraform,ansible,linux,bash,git&theme=dark" />
-
-<br/>
-
-Terraform · Ansible · Linux Administration · Bash Scripting · Git · GitHub · Python · SSH
-
-<br/>
-
-### 📊 MONITORING & OBSERVABILITY
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
-
-<br/>
-
-Prometheus · Grafana · Alertmanager · OpenTelemetry · Cloud Monitoring · Cloud Logging
-
-<br/>
-
-### 💻 PROGRAMMING & DATA
-
-<img src="https://skillicons.dev/icons?i=cpp,python,mysql,mongodb,postgres&theme=dark" />
-
-<br/>
-
-C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
+<a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
+<img src="https://img.shields.io/badge/📄_MY_RESUME-View%20Resume-2EA44F?style=for-the-badge&labelColor=black" />
+</a>
 
 </div>
 
 ---
 
-## CERTIFICATIONS
+## 💼 Featured Projects
+
+<div align="center">
+
+| Project | Description | Technologies |
+|:---|:---|:---|
+| **CloudNet Analytics** | Distributed log aggregation and analytics system using custom GCP networking and automated processing pipelines. | GCP, Linux, Python, Bash, Pub/Sub, BigQuery |
+| **MoneyLens.ai** | AI-powered personal finance platform with expense tracking, interactive analytics and personalized financial insights. | React, TypeScript, Node.js, MongoDB, Gemini AI |
+
+</div>
+
+### ☁️ CloudNet Analytics
+
+- Three Linux VMs deployed across isolated custom VPC subnets.
+- Automated log collection and processing using Python and Bash.
+- Cloud Storage and Pub/Sub integration.
+- Serverless data processing with Cloud Functions.
+- BigQuery analytics exposed through a Flask API.
+
+[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gongaakshay/cloudnet_analytics)
+
+### 💰 MoneyLens.ai
+
+- Income and expense tracking with Need / Want / Neutral classification.
+- AI-powered financial health scores and personalized insights.
+- Interactive financial dashboards and charts.
+- MongoDB-based transaction management and AI caching.
+- Excel report exports and responsive interface.
+
+[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gongaakshay/moneylens-ai)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://moneylens-ai.vercel.app)
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+### ☁️ Cloud Platforms & Networking
+
+<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AWS-EC2%20%7C%20EKS%20%7C%20VPC%20%7C%20IAM%20%7C%20S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+
+<img src="https://img.shields.io/badge/GCP-Compute%20Engine%20%7C%20VPC%20%7C%20IAM%20%7C%20Cloud%20Storage-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/NETWORKING-Subnets%20%7C%20Firewall%20Rules%20%7C%20SSH%20%7C%20DNS-34495E?style=for-the-badge" />
+
+<br/><br/>
+
+### ⚙️ Containers & CI/CD
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,nginx&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CONTAINERS-Docker%20%7C%20Docker%20Compose%20%7C%20Kubernetes-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
+<img src="https://img.shields.io/badge/CI%2FCD-Jenkins%20%7C%20GitHub%20Actions-444444?style=for-the-badge&logo=jenkins&logoColor=white" />
+
+<img src="https://img.shields.io/badge/DEPLOYMENT-Helm%20%7C%20Argo%20CD%20%7C%20Nginx-269539?style=for-the-badge" />
+
+<br/><br/>
+
+### 🔧 Infrastructure as Code & Automation
+
+<img src="https://skillicons.dev/icons?i=terraform,ansible,linux,bash,python,git,github&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/IaC-Terraform%20%7C%20Ansible-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
+
+<img src="https://img.shields.io/badge/SYSTEMS-Linux%20%7C%20Bash%20%7C%20SSH-333333?style=for-the-badge&logo=linux&logoColor=white" />
+
+<img src="https://img.shields.io/badge/VERSION%20CONTROL-Git%20%7C%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" />
+
+<br/><br/>
+
+### 📊 Monitoring & Observability
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/MONITORING-Prometheus%20%7C%20Grafana%20%7C%20Alertmanager-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+
+<img src="https://img.shields.io/badge/OBSERVABILITY-OpenTelemetry%20%7C%20Cloud%20Monitoring%20%7C%20Cloud%20Logging-4285F4?style=for-the-badge" />
+
+<br/><br/>
+
+### 💻 Programming & Databases
+
+<img src="https://skillicons.dev/icons?i=cpp,python,mysql,mongodb,postgres&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/LANGUAGES-C%2B%2B%20%7C%20Python%20%7C%20SQL-3776AB?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/DATABASES-MySQL%20%7C%20MongoDB%20%7C%20PostgreSQL-47A248?style=for-the-badge" />
+
+</div>
+
+---
+
+## 🏆 Certifications
 
 <div align="center">
 
@@ -153,26 +225,95 @@ C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
 
 ---
 
-## LET'S CONNECT
+## 📊 GitHub Analytics
 
 <div align="center">
 
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gongaakshay&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=gongaakshay&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gongaakshay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=gongaakshay&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=gongaakshay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" />
+
+</div>
+
+---
+
+## 🎯 Currently Exploring
+
+<div align="center">
+
+```mermaid
+mindmap
+  root((Cloud & DevOps))
+    Cloud
+      AWS
+      Google Cloud
+      Networking
+    Automation
+      Terraform
+      Ansible
+      Bash
+    Containers
+      Docker
+      Kubernetes
+      Helm
+    Delivery
+      CI/CD
+      GitOps
+      Jenkins
+    Reliability
+      Monitoring
+      Observability
+      SRE
+```
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with fellow engineers, exploring new technologies, and collaborating on interesting projects.
+
+<br/>
+
 <a href="https://www.linkedin.com/in/gonga-akshay/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:gongaakshay0571@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Drop%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
+
 <a href="https://github.com/gongaakshay">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" />
-
-### BUILDING · AUTOMATING · IMPROVING RELIABILITY
+### 🚀 BUILDING · AUTOMATING · IMPROVING RELIABILITY
 
 <sub>Always learning. Always improving.</sub>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 
 </div>
