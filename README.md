@@ -15,11 +15,36 @@
 
 <br/>
 
+<!-- Professional Profiles -->
+
 <a href="https://www.linkedin.com/in/gonga-akshay/">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
 </a>
 <a href="https://github.com/gongaakshay">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
+<a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
+<img src="https://img.shields.io/badge/RESUME-View%20Resume-2EA44F?style=flat-square&logo=googledrive&logoColor=white" />
+</a>
+
+<br/>
+
+<!-- Coding Profiles -->
+
+<a href="https://leetcode.com/gongaakshay71">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+</a>
+<a href="https://codeforces.com/profile/gongaakshay0571">
+<img src="https://img.shields.io/badge/Codeforces-445f9d?style=flat-square&logo=codeforces&logoColor=white" />
+</a>
+<a href="https://www.hackerrank.com/profile/YOUR_HACKERRANK_USERNAME">
+<img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" />
+</a>
+<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white" />
+</a>
+<a href="https://www.geeksforgeeks.org/user/YOUR_GFG_USERNAME/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -95,6 +120,7 @@ C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
 ## PROFESSIONAL EXPERIENCE
 
 ### Cloud Engineer
+
 **Cloud Ambassadors** | Bangalore, India
 
 `FEB 2026 — MAY 2026`
@@ -107,6 +133,7 @@ C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
 - Maintained deployment documentation, setup guides, and operational runbooks.
 
 ### Web Developer Intern
+
 **ExcelR EdTech** | Remote
 
 `MAY 2025 — JUL 2025`
@@ -120,46 +147,14 @@ C++ · Python · SQL · MySQL · MongoDB · PostgreSQL
 ## CERTIFICATIONS
 
 <p>
-Google Cloud Associate Cloud Engineer <br>
+<strong>Google Cloud Associate Cloud Engineer</strong><br/>
 <img src="https://img.shields.io/badge/Google%20Cloud-Associate%20Cloud%20Engineer-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
 
 <p>
-Google Cloud Digital Leader <br> <img src="https://img.shields.io/badge/Google%20Cloud-Digital%20Leader-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
+<strong>Google Cloud Digital Leader</strong><br/>
+<img src="https://img.shields.io/badge/Google%20Cloud-Digital%20Leader-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
 </p>
-
----
-
-## EDUCATION
-
-**B.Tech — Computer Science and Engineering**
-
-Narsimha Reddy Engineering College, Secunderabad
-
-`2022 — 2026` · **CGPA: 8.0 / 10**
-
----
-
-## COMPETITIVE PROGRAMMING
-
-<p align="center">
-<a href="https://leetcode.com/gongaakshay71">
-<img src="https://img.shields.io/badge/LeetCode-Knight-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-&nbsp;
-<a href="https://codeforces.com/profile/gongaakshay0571">
-<img src="https://img.shields.io/badge/Codeforces-Expert-445f9d?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
-</p>
-
-<div align="center">
-
-| Platform | Maximum Rating |
-|:---:|:---:|
-| LeetCode | **1902** |
-| Codeforces | **1612** |
-
-</div>
 
 ---
 
