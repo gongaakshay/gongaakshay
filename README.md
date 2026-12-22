@@ -9,7 +9,6 @@
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=black)](https://leetcode.com/u/gongaakshay571)
 [![HackerRank](https://img.shields.io/badge/HackerRank-Profile-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white&labelColor=black)](https://www.hackerrank.com/profile/gongaakshay0571)
 [![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white&labelColor=black)](https://www.codechef.com/users/gongaakshay)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white&labelColor=black)](https://www.geeksforgeeks.org/profile/gongaakshay)
 [![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=black)](https://codeforces.com/profile/gongaakshay0571)
 
 <br />
@@ -18,7 +17,7 @@
 
 </div>
 
----
+
 
 ## 🎯 About Me
 
@@ -35,6 +34,7 @@ const akshay = {
 ```
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
+
 
 ### 🚀 What Drives Me
 
@@ -53,41 +53,8 @@ const akshay = {
   </a>
 </p>
 
----
 
-## 💼 Featured Projects
 
-<div align="center">
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| **CloudNet Analytics** | Distributed log aggregation and analytics system using custom GCP networking and automated processing pipelines. | GCP, Linux, Python, Bash, Pub/Sub, BigQuery |
-| **MoneyLens.ai** | AI-powered personal finance platform with expense tracking, interactive analytics and personalized financial insights. | React, TypeScript, Node.js, MongoDB, Gemini AI |
-
-</div>
-
-### ☁️ CloudNet Analytics
-
-- Three Linux VMs deployed across isolated custom VPC subnets.
-- Automated log collection and processing using Python and Bash.
-- Cloud Storage and Pub/Sub integration.
-- Serverless data processing with Cloud Functions.
-- BigQuery analytics exposed through a Flask API.
-
-[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gongaakshay/cloudnet_analytics)
-
-### 💰 MoneyLens.ai
-
-- Income and expense tracking with Need / Want / Neutral classification.
-- AI-powered financial health scores and personalized insights.
-- Interactive financial dashboards and charts.
-- MongoDB-based transaction management and AI caching.
-- Excel report exports and responsive interface.
-
-[![GitHub](https://img.shields.io/badge/VIEW_PROJECT-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gongaakshay/moneylens-ai)
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-2EA44F?style=for-the-badge&logo=vercel&logoColor=white)](https://moneylens-ai.vercel.app)
-
----
 
 
 ## 🛠️ Tech Arsenal
@@ -141,17 +108,26 @@ const akshay = {
 
 </div>
 
----
+
 
 ## 🏆 Certifications
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-ASSOCIATE%20CLOUD%20ENGINEER-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GOOGLE%20CLOUD-DIGITAL%20LEADER-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+<table>
+<tr>
+<td align="center" width="50%">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="55" alt="Google Cloud"/>
+  <h3>Associate Cloud Engineer</h3>
+  <img src="https://img.shields.io/badge/GOOGLE_CLOUD-CERTIFIED-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+</td>
+<td align="center" width="50%">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="55" alt="Google Cloud"/>
+  <h3>Cloud Digital Leader</h3>
+  <img src="https://img.shields.io/badge/GOOGLE_CLOUD-CERTIFIED-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -159,9 +135,10 @@ const akshay = {
 
 ## 📊 GitHub Analytics
 
-<p align="center">
+<div align="center">
+    
   <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=gongaakshay&theme=radical&hide_border=true"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=hema-satya-nikhil&theme=radical&hide_border=true"
     height="200"
     alt="GitHub Streak Stats"
   />
@@ -170,68 +147,52 @@ const akshay = {
     height="200"
     alt="Most Used Languages"
   />
-</p>
+</div>
+
+
 
 ## 🎯 Currently Exploring
-
-<div align="center">
 
 ```mermaid
 mindmap
   root((Cloud & DevOps))
-    Cloud
+    Cloud Platforms
       AWS
       Google Cloud
       Networking
-    Automation
+    Infrastructure
       Terraform
       Ansible
-      Bash
+      Linux
     Containers
       Docker
       Kubernetes
       Helm
-    Delivery
-      CI/CD
-      GitOps
+    CI/CD & GitOps
       Jenkins
-    Reliability
-      Monitoring
-      Observability
-      SRE
+      Argo CD
+      GitOps
+    Observability
+      Prometheus
+      Grafana
+      OpenTelemetry
+    Scripting
+      Python
+      Bash
 ```
 
-</div>
-
----
-
-## 🤝 Let's Connect
+## 🤝 Let's Connect & Collaborate!
 
 <div align="center">
 
-I'm always interested in connecting with fellow engineers, exploring new technologies, and collaborating on interesting projects.
+I'm always excited to connect with fellow developers, work on interesting projects, or just have a chat about tech! 
 
-<br/>
+### 📬 Reach Out
 
-<a href="https://www.linkedin.com/in/gonga-akshay/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gonga-akshay)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow_Me-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/@__its.akshay)
+[![Email](https://img.shields.io/badge/Email-Drop_a_Message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gongaakshay0571@gmail.com)
 
-<a href="mailto:gongaakshay0571@gmail.com">
-<img src="https://img.shields.io/badge/Email-Drop%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://github.com/gongaakshay">
-<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-### 🚀 BUILDING · AUTOMATING · IMPROVING RELIABILITY
-
-<sub>Always learning. Always improving.</sub>
-
-<br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" />
 
