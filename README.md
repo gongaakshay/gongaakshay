@@ -35,15 +35,14 @@ const akshay = {
 
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
-
 ### 🚀 What Drives Me
 
-- 🧩 **Problem Solver** – Love tackling complex challenges with patience.
-- ☁️ **Cloud & DevOps Enthusiast** – Building, automating, and exploring cloud technologies.
-- ⚡ **Fast Learner** – Always curious and hungry to explore new technologies.
-- 💻 **Creative Coder** – I don't just write code, I craft meaningful solutions.
-- 📝 **Documentation Skills** – Making technical concepts clear and easy to follow.
-- 🎯 **Detail-Oriented** – Enjoy refining projects and perfecting the little things.
+- ☁️ **Cloud & DevOps** – Building and automating reliable cloud systems.
+- 🧩 **Problem Solver** – Patiently finding solutions to challenging problems.
+- ⚡ **Fast Learner** – Always exploring new technologies and tools.
+- 💻 **Creative Coder** – Turning ideas into practical solutions.
+- 📝 **Documentation** – Making technical knowledge easy to understand.
+- 🎯 **Detail-Oriented** – Focused on quality and continuous improvement.
 
 <br clear="right"/>
 
