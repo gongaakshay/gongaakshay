@@ -33,7 +33,8 @@ const akshay = {
     openTo: ["Cloud & DevOps Roles", "Software Engineering Opportunities", "Collaborations"]
 };
 ```
-<img align="right" alt="Coding" width="340" src="https://user-images.githubusercontent.com/58109796/233058941-9dd6c50a-a5ea-45fd-b788-c3bb8e00bffe.gif" />
+
+<img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif" />
 
 ### 🚀 What Drives Me
 
@@ -41,18 +42,16 @@ const akshay = {
 - ☁️ **Cloud & DevOps Enthusiast** – Building, automating, and exploring cloud technologies.
 - ⚡ **Fast Learner** – Always curious and hungry to explore new technologies.
 - 💻 **Creative Coder** – I don't just write code, I craft meaningful solutions.
-- 📝 **Documentation Enthusiast** – Turning technical learnings into clear, useful documentation.
+- 📝 **Documentation Skills** – Making technical concepts clear and easy to follow.
 - 🎯 **Detail-Oriented** – Enjoy refining projects and perfecting the little things.
 
 <br clear="right"/>
 
-<div align="center">
-
-<a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
-<img src="https://img.shields.io/badge/📄_MY_RESUME-View%20Resume-2EA44F?style=for-the-badge&labelColor=black" />
-</a>
-
-</div>
+<p align="center">
+  <a href="https://drive.google.com/file/d/1VqC3xCcx4_uV2Bad5aXce9LUPWpP_1_x/view?usp=sharing">
+    <img src="./assets/resume.svg?v=2" width="260" alt="My Resume"/>
+  </a>
+</p>
 
 ---
 
@@ -90,75 +89,55 @@ const akshay = {
 
 ---
 
+
 ## 🛠️ Tech Arsenal
 
 <div align="center">
 
-### ☁️ Cloud Platforms & Networking
 
-<img src="https://skillicons.dev/icons?i=aws,gcp&theme=dark" />
+### ☁️ Cloud Platforms
+<p align="center">
+  <img src="https://assets.aboutamazon.com/ff/9f/c88d0578474381e7ee1b6d337d23/aws-logo-rgb.png" width="55" alt="AWS Logo" />
+  <strong>AWS</strong>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" width="45" alt="Google Cloud Logo" />
+  <strong>GCP</strong>
+</p>
 
-<br/><br/>
+### ⚙️ Infrastructure & Containers
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 
-<img src="https://img.shields.io/badge/AWS-EC2%20%7C%20EKS%20%7C%20VPC%20%7C%20IAM%20%7C%20S3-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-
-<img src="https://img.shields.io/badge/GCP-Compute%20Engine%20%7C%20VPC%20%7C%20IAM%20%7C%20Cloud%20Storage-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/NETWORKING-Subnets%20%7C%20Firewall%20Rules%20%7C%20SSH%20%7C%20DNS-34495E?style=for-the-badge" />
-
-<br/><br/>
-
-### ⚙️ Containers & CI/CD
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,nginx&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/CONTAINERS-Docker%20%7C%20Docker%20Compose%20%7C%20Kubernetes-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-
-<img src="https://img.shields.io/badge/CI%2FCD-Jenkins%20%7C%20GitHub%20Actions-444444?style=for-the-badge&logo=jenkins&logoColor=white" />
-
-<img src="https://img.shields.io/badge/DEPLOYMENT-Helm%20%7C%20Argo%20CD%20%7C%20Nginx-269539?style=for-the-badge" />
-
-<br/><br/>
-
-### 🔧 Infrastructure as Code & Automation
-
-<img src="https://skillicons.dev/icons?i=terraform,ansible,linux,bash,python,git,github&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/IaC-Terraform%20%7C%20Ansible-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" />
-
-<img src="https://img.shields.io/badge/SYSTEMS-Linux%20%7C%20Bash%20%7C%20SSH-333333?style=for-the-badge&logo=linux&logoColor=white" />
-
-<img src="https://img.shields.io/badge/VERSION%20CONTROL-Git%20%7C%20GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" />
-
-<br/><br/>
+### 🔄 CI/CD, GitOps & Security
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white)
+![Docker Hub](https://img.shields.io/badge/Docker_Hub-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ### 📊 Monitoring & Observability
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![Cloud Monitoring](https://img.shields.io/badge/Cloud_Monitoring-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Cloud Logging](https://img.shields.io/badge/Cloud_Logging-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark" />
+### 🐧 Systems & Networking
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![SSH](https://img.shields.io/badge/SSH-333333?style=for-the-badge&logo=openssh&logoColor=white)
+![DNS](https://img.shields.io/badge/DNS-2563EB?style=for-the-badge)
+![TCP%2FIP](https://img.shields.io/badge/TCP%2FIP-2563EB?style=for-the-badge)
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/MONITORING-Prometheus%20%7C%20Grafana%20%7C%20Alertmanager-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-
-<img src="https://img.shields.io/badge/OBSERVABILITY-OpenTelemetry%20%7C%20Cloud%20Monitoring%20%7C%20Cloud%20Logging-4285F4?style=for-the-badge" />
-
-<br/><br/>
-
-### 💻 Programming & Databases
-
-<img src="https://skillicons.dev/icons?i=cpp,python,mysql,mongodb,postgres&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LANGUAGES-C%2B%2B%20%7C%20Python%20%7C%20SQL-3776AB?style=for-the-badge" />
-
-<img src="https://img.shields.io/badge/DATABASES-MySQL%20%7C%20MongoDB%20%7C%20PostgreSQL-47A248?style=for-the-badge" />
+### 💻 Programming & Scripting
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
@@ -176,35 +155,22 @@ const akshay = {
 
 </div>
 
----
+
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=gongaakshay&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=gongaakshay&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gongaakshay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=gongaakshay&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=gongaakshay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" />
-
-</div>
-
----
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=gongaakshay&theme=radical&hide_border=true"
+    height="200"
+    alt="GitHub Streak Stats"
+  />
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gongaakshay&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    height="200"
+    alt="Most Used Languages"
+  />
+</p>
 
 ## 🎯 Currently Exploring
 
