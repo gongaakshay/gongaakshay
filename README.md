@@ -37,12 +37,12 @@ const akshay = {
 
 ### 🚀 What Drives Me
 
-- 🧩 **Problem Solver** – Love tackling complex challenges with patience.
-- ☁️ **Cloud & DevOps Enthusiast** – Building, automating, and exploring cloud technologies.
-- ⚡ **Fast Learner** – Always curious and hungry to explore new technologies.
-- 💻 **Creative Coder** – Turning ideas into practical solutions.
-- 📝 **Documentation Skills** – Making technical concepts clear and easy to follow.
-- 🎯 **Detail-Oriented** – Enjoy refining projects and perfecting the little things.
+- 🧩 **Problem Solver** – Solving challenges with patience.
+- ☁️ **Cloud & DevOps** – Building reliable cloud systems.
+- ⚡ **Fast Learner** – Always exploring new technologies.
+- 💻 **Creative Coder** – Turning ideas into solutions.
+- 📝 **Documentation** – Keeping technical knowledge clear.
+- 🎯 **Detail-Oriented** – Focused on quality and improvement.
 
 <br clear="right"/>
 
