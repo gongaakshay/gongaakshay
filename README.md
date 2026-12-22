@@ -21,9 +21,6 @@
 <a href="https://github.com/gongaakshay">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" />
 </a>
-<a href="https://wellfound.com/u/gonga-akshay">
-<img src="https://img.shields.io/badge/WELLFOUND-000000?style=flat-square&logo=wellfound&logoColor=white" />
-</a>
 
 <br/><br/>
 
